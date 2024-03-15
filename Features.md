@@ -1,0 +1,6 @@
+- Database Selection: Begin by selecting a database file when launching the script!<br>
+- Full Paths: If your file resides outside the SQL Prompt folder, enter its complete path!<br>
+- Navigate Up: Tired of typing lengthy paths? Utilize ".." to navigate to the parent folder! For instance: ../example.db<br>
+- Multi-line Input: Borrowing from bash, append a backslash at the end of a command for multi-line input!<br>
+- Command Freedom: No pesky autocorrect interfering! Feel free to input any SQL commands!<br>
+- Command Output: Instantly view the output of the SQL command you executed!
